@@ -86,14 +86,14 @@ dropdownList.Visible = false
 local locations = {
     ["1"] = Vector3.new(4223, -2236, -4666),
     ["2"] = Vector3.new(4307, -2236, -4694),
-    ["3"] = Vector3.new(4240, -1988, -4644)
-    ["4"] = Vector3.new(4387, -1989, -4728)
-    ["5"] = Vector3.new(4340, -2237, -4703)
-    ["6"] = Vector3.new(4411, -2237, -4660)
-    ["7"] = Vector3.new(4427, -2482, -4693)
-    ["8"] = Vector3.new(4336, -2706, -4686)
-    ["9"] = Vector3.new(4404, -2707, -4756)
-    ["10"] = Vector3.new(4315, -2484, -4665)
+    ["3"] = Vector3.new(4240, -1988, -4644),
+    ["4"] = Vector3.new(4387, -1989, -4728),
+    ["5"] = Vector3.new(4340, -2237, -4703),
+    ["6"] = Vector3.new(4411, -2237, -4660),
+    ["7"] = Vector3.new(4427, -2482, -4693),
+    ["8"] = Vector3.new(4336, -2706, -4686),
+    ["9"] = Vector3.new(4404, -2707, -4756),
+    ["10"] = Vector3.new(4315, -2484, -4665),
 }
 
 local function teleportTo(pos)
